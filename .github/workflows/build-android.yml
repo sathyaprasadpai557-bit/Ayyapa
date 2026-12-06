@@ -13,7 +13,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
       - name: Restore project folders from uploaded root files
         run: |
           mkdir -p frontend/src backend
