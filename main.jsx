@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { Activity, Bell, CalendarDays, CheckCircle2, ChevronRight, CircleAlert, Clock3, ExternalLink, Flame, Gauge, History, Home, Menu, RefreshCw, Route, ShieldCheck, Smartphone, Wifi, XCircle } from 'lucide-react';
 import './style.css';
 
-const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+const API = (import.meta.env.VITE_API_BASE_URL || 'https://ayyapa.onrender.com').replace(/\/$/, '');
 const portal = 'https://sabarimalaonline.org/';
 const initialLogs = [
   {time:'Not yet checked',route:'Erumeli',status:'NOT TESTED',detail:'Live portal integration is not configured'},
