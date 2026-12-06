@@ -30,6 +30,8 @@ jobs:
           test -f frontend/src/style.css
       - name: Build web app and sync Android
         working-directory: frontend
+        env:
+          VITE_API_BASE_URL: https://ayyapa.onrender.com
         run: |
           npm install
           npm run build
